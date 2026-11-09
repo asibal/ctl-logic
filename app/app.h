@@ -7,7 +7,7 @@
 #include "plat.h"
 #include "gm.h"
 
-#define APP_NAME "CTL-Logic"
+#define APP_NAME "LOGIC"
 #define APP_TAGLINE "Based on CTL-1"
 #define APP_BLOCK 256u                   /* the GM synth's block: 5.8 ms at 44.1 kHz */
 
