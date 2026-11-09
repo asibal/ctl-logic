@@ -1446,7 +1446,7 @@ static void text_r(int32_t rx, int32_t y, const felucca_font_t *f, const char *s
     cv_text(rx - text_w(f, s), y, f, s, c);
 }
 
-/* fill the entire screen with bg and draw str centred in FONT_XL */
+/* fill the entire screen with bg and draw str centred in FONT_L */
 static void show_channel_name(const char *str, uint16_t fg, uint16_t bg)
 {
 
@@ -1533,8 +1533,8 @@ char kdisp[24];
     cv_begin(240, 140, bg);
     cv_text(10, 8, &FONT_B, ui.last[0] ? ui.last : "", K_WHITE);
     // text position inside bg left, top
-    int32_t tw = text_w(&FONT_XL, str);
-    cv_text((240 - tw) / 2, 50, &FONT_XL, str, fg);
+    int32_t tw = text_w(&FONT_L, str);
+    cv_text((240 - tw) / 2, 50, &FONT_L, str, fg);
     // position left, top
     // cv_blit(0, 21);
 
@@ -2052,8 +2052,8 @@ static void draw_chan_names(void)
         /* slot background: highlight the cursor position */
         cv_round(x, 28, 40, 56, 6, active ? K_COOL_T : K_PANEL);
         /* character label */
-        cv_text(x + (40 - text_w(&FONT_XL, ch)) / 2,
-                vc(&FONT_XL, 28, 56), &FONT_XL, ch,
+        cv_text(x + (40 - text_w(&FONT_L, ch)) / 2,
+                vc(&FONT_L, 28, 56), &FONT_L, ch,
                 active ? K_COOL_D : K_TEXT);
     }
     cv_text(10, 96, &FONT_XS, "PRST: channel   K1: cursor   K2: char   K3: color", K_DIM);

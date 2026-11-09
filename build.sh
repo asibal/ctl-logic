@@ -11,7 +11,7 @@ cd "$(dirname "$0")"
 
 cleanup() {
     git -C base checkout -- device/main_fm1.c tools/gen_font.py 2>/dev/null || true
-    rm -f base/assets/fonts/Bytesized-Regular.ttf
+    rm -f base/assets/fonts/ReadexPro-SemiBold.ttf
 }
 trap cleanup EXIT INT TERM
 
@@ -23,8 +23,8 @@ if [ -f app/gen_font.py ]; then
     cp app/gen_font.py base/tools/gen_font.py
 fi
 
-if [ -f app/Bytesized-Regular.ttf ]; then
-    cp app/Bytesized-Regular.ttf base/assets/fonts/Bytesized-Regular.ttf
+if [ -f app/ReadexPro-SemiBold.ttf ]; then
+    cp app/ReadexPro-SemiBold.ttf base/assets/fonts/ReadexPro-SemiBold.ttf
 fi
 
 export JIELI_TOOLCHAIN="${JIELI_TOOLCHAIN:-$HOME/.jieli/toolchain}"

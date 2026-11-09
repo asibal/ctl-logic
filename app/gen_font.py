@@ -38,12 +38,7 @@ FONTSETS = {
                ("S", "BarlowSemiCondensed-Medium.ttf", 15, 1, False, 32, 126),
                ("B", "BarlowSemiCondensed-Bold.ttf", 15, 1, False, 32, 126),
                ("M", "BarlowSemiCondensed-SemiBold.ttf", 23, 1, False, 32, 95),
-               # reduce charset to 84 to save size.
-               # FONT_L is only used on CTL-LOGIC start screen
-               # make the size smaller to recover space.
-               ("L", "Bytesized-Regular.ttf", 35, 1, False, 32, 84),
-               ("XL", "BarlowSemiCondensed-Bold.ttf", 60, 1, False, 32, 90)],    # capitals and digits, as the others
-                                                                                  # (the splash, the panel: 14 KB less)
+               ("L", "ReadexPro-SemiBold.ttf", 55, 1, False, 32, 90)],    # capitals and digits, as the others
     "inter": [("T", "Inter[opsz,wght].ttf@wght=600", 9, 1, False, 32, 95),
               ("XS", "Inter[opsz,wght].ttf@wght=600", 11, 1, False, 32, 126),
               ("S", "Inter[opsz,wght].ttf@wght=500", 14, 1, False, 32, 126),
