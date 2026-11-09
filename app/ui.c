@@ -1832,7 +1832,7 @@ static void draw_ports(int32_t y0)
 
 static void draw_play(void)
 {
-    cv_text(12, 4, &FONT_B, ui.last[0] ? ui.last : "Press Home to go to Play Mode", ui.last[0] ? K_TEXT : K_DIM);
+    cv_text(12, 4, &FONT_B, ui.last[0] ? ui.last : "", ui.last[0] ? K_TEXT : K_DIM);
     if (!LOGIC_MODE) {
         draw_keys(32, 46);
         draw_ports(86);

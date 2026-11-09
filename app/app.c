@@ -67,7 +67,7 @@ void app_splash(void)                    /* ui.c's paper and ink */
     cv_begin(240, 64, RGB(0, 0, 0));
     {
         int32_t w = text_w(&FONT_L, APP_NAME);
-        cv_text((240 - w) / 2, 0, &FONT_L, APP_NAME, RGB(0, 255, 55));
+        cv_text((240 - w) / 2, 0, &FONT_L, APP_NAME, RGB(141, 255, 0));
     }
     cv_blit(0, 112);
 }
