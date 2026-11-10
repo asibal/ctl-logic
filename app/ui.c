@@ -1450,6 +1450,23 @@ static void text_r(int32_t rx, int32_t y, const felucca_font_t *f, const char *s
 static void show_channel_name(const char *str, uint16_t fg, uint16_t bg)
 {
 
+    // TEST OPENING SCREEN ON CHANNEL 2
+    // if (proj.chan == 1) {
+    //     lcd_fill(0, 0, 240, 240, RGB(0, 0, 0));
+    //     cv_begin(240, 240, RGB(0, 0, 0));
+    //     {
+    //         // cv_text(25, 0, &FONT_L, "CTL", RGB(141, 255, 0));
+    //         cv_text(25, 25, &FONT_L, "CTL", K_GREY);
+    //         int32_t w = text_w(&FONT_L, APP_NAME);
+    //         // cv_text((240 - w) / 2, 45, &FONT_L, APP_NAME, RGB(141, 255, 0));
+    //         cv_text((240 - w) / 2, 70, &FONT_L, APP_NAME, RGB(141, 255, 0));
+    //     }
+    //     // top should be 70
+    //     cv_blit(0, 0);
+    //     return;
+    // }
+
+
     // this rectangle fill replaces the draw_knobs area
     cv_begin(240, KNB_H, CHAN_COLOR[chan_color(proj.chan)]);
 
@@ -1462,7 +1479,7 @@ static void show_channel_name(const char *str, uint16_t fg, uint16_t bg)
     // }
 
     // knob names
-char kdisp[24];
+    char kdisp[24];
     char *p = kdisp;
     
     // Check if all knob values are blank or spaces

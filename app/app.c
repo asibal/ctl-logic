@@ -64,12 +64,16 @@ void app_say(const char *a, const char *b) { ui_say(a, b); }
 void app_splash(void)                    /* ui.c's paper and ink */
 {
     lcd_fill(0, 0, 240, 240, RGB(0, 0, 0));
-    cv_begin(240, 64, RGB(0, 0, 0));
+    cv_begin(240, 240, RGB(0, 0, 0));
     {
+        // cv_text(25, 0, &FONT_L, "CTL", RGB(141, 255, 0));
+        cv_text(25, 25, &FONT_L, "CTL", K_GREY);
         int32_t w = text_w(&FONT_L, APP_NAME);
-        cv_text((240 - w) / 2, 0, &FONT_L, APP_NAME, RGB(141, 255, 0));
+        // cv_text((240 - w) / 2, 45, &FONT_L, APP_NAME, RGB(141, 255, 0));
+        cv_text((240 - w) / 2, 70, &FONT_L, APP_NAME, RGB(141, 255, 0));
     }
-    cv_blit(0, 112);
+    // top should be 70
+    cv_blit(0, 0);
 }
 
 #ifdef PLAT_HOST
